@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piedra, Papel, Tijera - Juego</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor-juego">
+        <header>
+            <h1><i class="fas fa-gamepad"></i> Piedra, Papel o Tijera</h1>
+        </header>
+            <!-- 
+            =======================================
+            PUNTOS ACUMULADOS DE USUARIO Y MAQUINA 
+            =======================================
+            -->
+        <section id="marcador-container">
+            <div class="marcador-item">
+                <span class="etiqueta">Victorias (K):</span>
+                <span id="contador-k" class="puntos-k">0</span>
+            </div>
+            <div class="marcador-item">
+                <span class="etiqueta">Derrotas (J):</span>
+                <span id="contador-j" class="puntos-j">0</span>
+            </div>
+        </section>
+            <!--
+             =========================================
+             AREA DE SELECCION PARA COMIENZO DE JUEGO
+             =========================================
+              -->
+        <section id="area-batalla">
+            <div class="eleccion" id="eleccion-usuario">
+                <h3>Tú (X)</h3>
+                <div class="icono-grande" id="icono-x">?</div>
+            </div>
+            <div class="vs">VS</div>
+            <div class="eleccion" id="eleccion-maquina">
+                <h3>Máquina (Y)</h3>
+                <div class="icono-grande" id="icono-y">?</div>
+            </div>
+        </section>
+        
+        <section id="resultado-container">
+            <p id="texto-resultado">¡Elige tu arma para comenzar!</p>
+        </section>
+
+        <section id="opciones-container">
+            <h3>Elige tu opción (X):</h3>
+            <div class="botones-opciones">
+                
+                <button class="btn-opcion" id="btn-a" onclick="jugar('A')">
+                    <i class="fas fa-hand-rock"></i>
+                    <span class="letgetra-opcion">A (Piedra)</span>
+                </button>
+
+                <button class="btn-opcion" id="btn-b" onclick="jugar('B')">
+                    <i class="fas fa-hand-paper"></i>
+                    <span class="letra-opcion">B (Papel)</span>
+                </button>
+
+                <button class="btn-opcion" id="btn-c" onclick="jugar('C')">
+                    <i class="fas fa-hand-scissors"></i>
+                    <span class="letra-opcion">C (Tijera)</span>
+                </button>
+
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
